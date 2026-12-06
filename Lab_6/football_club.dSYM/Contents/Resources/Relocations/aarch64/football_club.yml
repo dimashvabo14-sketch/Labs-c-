@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     "/Users/dmitrijsvabo/Desktop/пнаяву/лабы/Lab_6/football_club"
+relocations:     []
+...

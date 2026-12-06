@@ -1,0 +1,11 @@
+1;Thibaut Courtois;Goalkeeper;32;0;25
+2;Dani Carvajal;Defender;32;6;12
+3;Eder Militao;Defender;26;2;60
+4;Antonio Rudiger;Defender;31;3;25
+5;Jude Bellingham;Midfielder;21;23;180
+6;Federico Valverde;Midfielder;26;5;130
+7;Vinicius Junior;Forward;24;24;200
+8;Eduardo Camavinga;Midfielder;22;1;100
+9;Kylian Mbappe;Forward;25;31;180
+10;Luka Modric;Midfielder;39;2;6
+14;kjlrag;ur;19;37;90
